@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Практична робота 5</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #eef6ff, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.container {
+    width: 420px;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.field {
+    margin-bottom: 12px;
+}
+
+label {
+    font-size: 13px;
+    color: #666;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-top: 5px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 8px rgba(79,172,254,0.3);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #4facfe, #00c6ff);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Порівняти надійність одноколової та двоколової систем електропередачі</h2>
+
+<form method="POST">
+
+<div class="field"><label>ПЛ-110 (кВ)</label><input name="pL110KVOmegaVal"></div>
+<div class="field"><label>Т-110 (кВ)</label><input name="t110KVOmegaVal"></div>
+<div class="field"><label>V-110 (кВ)</label><input name="v110KVOmegaVal"></div>
+<div class="field"><label>V-10 (малооливний) (кВ)</label><input name="v10KVOmegaVal"></div>
+<div class="field"><label>Збірні шини 10 кВ на 1 приєднання</label><input name="tiresOmegaVal"></div>
+<div class="field"><label>ПЛ-110 (кВ)</label><input name="pL110KVTviVal"></div>
+<div class="field"><label>Т-110 (кВ)</label><input name="t110KVTviVal"></div>
+<div class="field"><label>V-110 (кВ)</label><input name="v110KVTviVal"></div>
+<div class="field"><label>V-10 (кВ)</label><input name="v10KVTviVal"></div>
+<div class="field"><label>Збірні шини 10 кВ на 1 приєднання</label><input name="tiresTviVal"></div>
+<div class="field"><label>kmax</label><input name="plannedKMaxVal"></div>
+
+<button type="submit">Розрахувати</button>
+</form>
+
+<a href="/">Назад</a>
+</div>
+
+</body>
+</html>

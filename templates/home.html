@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Практична робота 5</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+a {
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #eef6ff, #ffffff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.7);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.btn {
+    display: block;
+    width: 260px;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4facfe, #00c6ff);
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,150,255,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Оберіть калькулятор:</h1>
+
+    <a href="/calc1"><button class="btn">Порівняти надійність одноколової та двоколової систем електропередачі</button></a>
+    <a href="/calc2"><button class="btn">Розрахувати збитки від перерв електропостачання у разі застосування однотрансформаторної ГПП</button></a>
+</div>
+
+</body>
+</html>
